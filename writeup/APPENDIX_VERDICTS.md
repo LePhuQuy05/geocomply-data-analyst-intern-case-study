@@ -23,7 +23,7 @@ Minh #15.
 | 6 | Thao | 16 Sep 21:15 | 3,200,000 | Adidas | **Fraud (80%)** | New MAC device 00:9D:6B:0D:03:0C; high amount on a compromised account; US IP | Valid-range coordinates fall in the South Pacific Ocean; location is unreliable (spoof or error), but the verdict does not rest on it |
 | 7 | Thao | 18 Sep 23:40 | 3,500,000 | Chanel | **Fraud (80%)** | New UUID device; high-value luxury purchase; US IP; account already showing takeover pattern | Latitude −92.253425 is invalid (outside −90..90); location unusable; verdict unchanged |
 | 8 | Thao | 19 Sep 20:42 | 2,000,000 | Lazada | **Fraud (97%)** | Same A8 device as Thao #2 and Lan #17–20; runs inside Lan's 20:31–20:50 card-testing/Apple window; DC GPS; US-Senate DC IP | None; this is the transaction that most tightly joins the Thao and Lan cases |
-| 9 | Thao | 20 Sep 09:58 | 5,000,000 | Puma | **Can't tell (?65; P(fraud) 60–65%)** | Two-sided: non-IP evidence leans fraud (new UUID device; 5M, largest amount; account 8/9 fraud; 156.33 prefix), but the IP is invalid, GPS is home, 1,091 km/h is inherited from #8, and no shared device/card-testing link | IP 156.33.341.9 is invalid (octet 341); could be a typo for a valid US 156.33.34.19 address, but I do not silently repair it. ?65 is below the ~75% fraud threshold. **Minority view:** a valid US/ring-repaired IP would move it to fraud; a VN address or confirmed home purchase would move it to legit. Needs IP repair and customer/vendor confirmation |
+| 9 | Thao | 20 Sep 09:58 | 5,000,000 | Puma | **Can't tell (?65; P(fraud) 60–65%)** | Two-sided: non-IP evidence leans fraud (new UUID device; 5M, largest amount; eight frauds among the other nine Thao rows; 156.33 prefix), but the IP is invalid, GPS is home, 1,091 km/h is inherited from #8, and no shared device/card-testing link | IP 156.33.341.9 is invalid (octet 341); could be a typo for a valid US 156.33.34.19 address, but I do not silently repair it. ?65 is below the ~75% fraud threshold. **Minority view:** a valid US/ring-repaired IP would move it to fraud; a VN address or confirmed home purchase would move it to legit. Needs IP repair and customer/vendor confirmation |
 | 10 | Thao | 25 Sep 03:56 | 2,500,000 | Google | **Fraud (94%)** | Same BC device as #3; Melbourne GPS vs US IP (Rule A); 03:56; high amount | Rule B misses #10 because the device is not new (reused from #3) and the amount is below 3× the prior average; BC reuse is strong evidence |
 | 11 | Minh | 03 Sep 09:10 | 350,000 | Grab | **Legit (97%)** | Usual device 3C:22:FB:10:4A:91; home area; VN IP; ordinary amount | IP city geolocates to Đồng Hới (central VN) rather than HCMC; country matches, so not a fraud signal |
 | 12 | Minh | 03 Sep 21:05 | 1,800,000 | Changi Duty Free | **Legit (93%)** | Usual device; Singapore GPS and SG IP; travel context; duty-free purchase | None |
@@ -131,7 +131,7 @@ handoff is deliberately stricter at 0.80. #5 F75 is above my call threshold but
 would route to a human (`needs_human`), not an analyst-ready draft.
 
 **#9 minority view.** Non-IP evidence (new UUID device, 5M largest amount,
-account 8/9 fraud, 156.33 prefix) leans fraud. If the IP is repaired to a valid
+eight frauds among the other nine Thao rows, 156.33 prefix) leans fraud. If the IP is repaired to a valid
 US address — or ring evidence links the row — move it to fraud; if the address is
 VN or a home purchase is confirmed, move it to legit.
 

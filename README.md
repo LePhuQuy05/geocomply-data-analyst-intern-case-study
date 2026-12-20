@@ -117,7 +117,7 @@ Full reasoning and caveats are in the write-up and appendix.
 | Write-up ≤3 pages with agent flow diagram; Part 1 verdict table may be an appendix | [writeup/SOLUTION.pdf](writeup/SOLUTION.pdf) (3 pages), [writeup/SOLUTION.md](writeup/SOLUTION.md), [writeup/AGENT_FLOW.svg](writeup/AGENT_FLOW.svg), [writeup/APPENDIX_VERDICTS.md](writeup/APPENDIX_VERDICTS.md) |
 | Code for Parts 1 and 2, with at least one unit test for data-quality checks | `geofraud/`, [tests/test_quality.py](tests/test_quality.py); 72 tests, 96% coverage |
 | No API keys or other secrets | `.gitignore`; hygiene scan in [scripts/verify_submission.py](scripts/verify_submission.py); no secrets committed |
-| Commit as you work | 11 commits dated 20 December 2026; see `git log` |
+| Commit as you work | 12 commits dated 20 December 2026; see `git log` |
 | State assumptions | Assumptions in the write-up; README below; Appendix A5 |
 | One short paragraph on AI use, including a disagreement | §AI-use in the write-up; README AI-use note |
 | Public GitHub repository | https://github.com/LePhuQuy05/geocomply-data-analyst-intern-case-study |
@@ -196,5 +196,5 @@ I used an AI assistant (DeepSeek via DSH) to check the assignment PDF, draft and
 - [x] AI-use paragraph with two genuine disagreements
 - [x] Assumptions stated; invalid values retained and flagged
 - [x] No API keys or other secrets
-- [x] Incremental commit history (11 commits, 20 December 2026)
+- [x] Incremental commit history (12 commits, 20 December 2026)
 - [x] Public repository: https://github.com/LePhuQuy05/geocomply-data-analyst-intern-case-study
