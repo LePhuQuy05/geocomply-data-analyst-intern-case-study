@@ -1,0 +1,8 @@
+-r requirements.txt
+# Optional tools for tests, coverage and lint.
+pytest>=8.0
+pytest-cov>=5.0
+ruff>=0.6
+# Docs tooling: render the Markdown write-up to PDF and verify the submission.
+markdown>=3.6
+pypdf>=5.0

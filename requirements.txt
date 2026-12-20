@@ -1,0 +1,3 @@
+# Python's zoneinfo on Windows needs an IANA tz database; on Linux/macOS the
+# system database is normally present and this requirement is skipped.
+tzdata>=2024.1; sys_platform == "win32"
