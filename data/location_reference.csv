@@ -1,0 +1,16 @@
+latitude,longitude,country_code,city,timezone,location_type,source,notes
+10.7721095,106.6982784,VN,Ho Chi Minh City,Asia/Ho_Chi_Minh,land,BigDataCloud reverse geocode 2026-12-18,Thao usual home area
+20.837134,106.686365,VN,Hai Phong,Asia/Ho_Chi_Minh,land,BigDataCloud reverse geocode 2026-12-18,~1,100 km north of Thao's home
+38.897710,-77.036487,US,Washington DC,America/New_York,land,BigDataCloud reverse geocode 2026-12-18,Near the White House
+48.794301,29.116393,UA,Haisyn (Vinnytsia Oblast),Europe/Kyiv,land,BigDataCloud reverse geocode 2026-12-18,Ukraine
+38.897575,-77.035641,US,Washington DC,America/New_York,land,BigDataCloud reverse geocode 2026-12-18,Near the White House
+-30.418506,-131.569966,,South Pacific Ocean,,ocean,BigDataCloud reverse geocode 2026-12-18,"No country returned (Polynesia); open water, not a plausible purchase location"
+-92.253425,-12.568422,,Unknown,,invalid,local validation 2026-12-18,"Latitude -92.253425 is outside [-90, 90]; reverse geocode rejected"
+38.897197,-77.037511,US,Washington DC,America/New_York,land,BigDataCloud reverse geocode 2026-12-18,Near the White House
+10.772836,106.697952,VN,Ho Chi Minh City,Asia/Ho_Chi_Minh,land,BigDataCloud reverse geocode 2026-12-18,Ho Chi Minh City
+-37.809677,144.967557,AU,Melbourne,Australia/Melbourne,land,BigDataCloud reverse geocode 2026-12-18,Melbourne CBD
+10.776900,106.700900,VN,Ho Chi Minh City,Asia/Ho_Chi_Minh,land,BigDataCloud reverse geocode 2026-12-18,Ho Chi Minh City
+1.364400,103.991500,SG,Singapore,Asia/Singapore,land,BigDataCloud reverse geocode 2026-12-18,Changi area
+35.676200,139.650300,JP,Tokyo,Asia/Tokyo,land,BigDataCloud reverse geocode 2026-12-18,Tokyo
+21.028500,105.854200,VN,Hanoi,Asia/Ho_Chi_Minh,land,BigDataCloud reverse geocode 2026-12-18,Hanoi
+38.897300,-77.037500,US,Washington DC,America/New_York,land,BigDataCloud reverse geocode 2026-12-18,Near the White House
