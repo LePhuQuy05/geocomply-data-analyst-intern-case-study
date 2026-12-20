@@ -4,7 +4,7 @@
 
 **Appendix:** `writeup/APPENDIX_VERDICTS.md` (A1 verdict table, A2 data-quality notes, A3 ranked links, A4 audit of the AI summary, A5 calibration and baseline notes).
 
-> **Short answer.** Thao's account was taken over: eight of her ten transactions are fraud and one is can't tell. Lan disputed only #20, but #17–19 are card testing on A8, the same device used on Thao #2 and #8, and #20 is the cash-out. Minh's activity fits travel and a VPN, so he is likely a Rule-A false positive; #15 stays unresolved because its IP is Thao #4's exact IP. The AI summary gets #20's verdict right for the wrong reasons and recommends a harmful action.
+> **Short answer.** Thao's account was taken over: eight of her ten transactions are fraud and one is can't tell. Lan disputed only #20, but #17–19 are card testing on A8:20:66:58:8D:41, the same device used on Thao #2 and #8, and #20 is the cash-out. Minh's activity fits travel and a VPN, so he is likely a Rule-A false positive; #15 stays unresolved because its IP is Thao #4's exact IP. The AI summary gets #20's verdict right for the wrong reasons and recommends a harmful action.
 
 **Assumptions.** GPS is device-reported and spoofable; I never treat it as verified location. IP/geo attributes come from snapshots looked up on 18 December 2026 (`data/ip_intel.csv`, `data/location_reference.csv`; ipinfo.io, ARIN RDAP, BigDataCloud); they are approximate and may differ from 2020, so they support a conclusion but never carry one alone. 900 km/h is my plausible-travel ceiling. Rule B depends on what "new device" means: my default is history before the current day, with the strict variant also reported. Customer reports are a biased label, not ground truth. Invalid source values stay visible and flagged.
 
