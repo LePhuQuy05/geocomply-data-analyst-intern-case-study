@@ -1,0 +1,3 @@
+rule,logic,flagged_per_day,confirmed_fraud_among_flagged
+A,IP country differs from GPS country,1500,150
+B,New device + first purchase at this vendor + amount above 3x the customer's average,250,90

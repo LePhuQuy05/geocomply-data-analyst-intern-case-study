@@ -1,0 +1,16 @@
+ip_address,is_valid,country_code,country_name,city,asn,org,source,checked_at,notes
+118.69.35.205,true,VN,Vietnam,Ho Chi Minh City,AS18403,FPT Telecom Company,ipinfo.io,2026-12-18,Residential ISP IP
+156.33.241.5,true,US,United States,Ashburn,AS3495,US Senate,ipinfo.io,2026-12-18,ARIN RDAP NET-156-33-0-0-1 (United States Senate)
+13.32.32.0,true,HK,Hong Kong,Hong Kong,AS16509,"Amazon.com, Inc.",ipinfo.io,2026-12-18,"AWS/CloudFront anycast range; .0 is a network address (valid IPv4, unusual host); country can vary by database"
+173.166.164.121,true,US,United States,Montgomery Village,AS7922,"Comcast Cable Communications, LLC",ipinfo.io,2026-12-18,Shared by Thao #4 and Minh #15; residential ISP IP
+156.33.241.8,true,US,United States,Ashburn,AS3495,US Senate,ipinfo.io,2026-12-18,ARIN RDAP NET-156-33-0-0-1 (United States Senate)
+173.166.175.121,true,US,United States,Linthicum,AS7922,"Comcast Cable Communications, LLC",ipinfo.io,2026-12-18,Residential ISP IP
+98.139.212.180,true,US,United States,New York City,AS26101,Yahoo Holdings Inc.,ipinfo.io,2026-12-18,Consumer web/ISP range
+156.33.242.9,true,US,United States,Washington,AS3495,US Senate,ipinfo.io,2026-12-18,IP on Thao #8; ARIN RDAP NET-156-33-0-0-1; no evidence of VPN status
+156.33.341.9,false,,,,,,local validation,2026-12-18,"Invalid IPv4: octet 341 is greater than 255; no lookup performed"
+156.33.241.10,true,US,United States,Ashburn,AS3495,US Senate,ipinfo.io,2026-12-18,ARIN RDAP NET-156-33-0-0-1 (United States Senate)
+113.161.12.40,true,VN,Vietnam,Đồng Hới,AS45899,VNPT Corp,ipinfo.io,2026-12-18,Residential ISP IP; city differs from GPS city
+103.252.200.14,true,SG,Singapore,Singapore,AS56300,MyRepublic Ltd.,ipinfo.io,2026-12-18,ISP IP
+156.33.242.11,true,US,United States,Washington,AS3495,US Senate,ipinfo.io,2026-12-18,ARIN RDAP NET-156-33-0-0-1 (United States Senate)
+156.33.242.12,true,US,United States,Washington,AS3495,US Senate,ipinfo.io,2026-12-18,IP on Lan #20; ARIN RDAP NET-156-33-0-0-1; public lookup does not support "known VPN"
+14.162.5.77,true,VN,Vietnam,Đan Phượng,AS45899,VNPT Corp,ipinfo.io,2026-12-18,Residential ISP IP
