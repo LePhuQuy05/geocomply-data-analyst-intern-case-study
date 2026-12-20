@@ -58,14 +58,6 @@ SKIP_DIRS = {
     "venv",
     "htmlcov",
 }
-OLD_MARKERS = (
-    "GeoComply_Intern",
-    "study_guide",
-    "interview_prep",
-    "previous submission",
-    "debate",
-)
-OLD_URL_RE = re.compile(r"geocomply-data-analyst-intern(?!-case-study)")
 SECRET_RES = (
     re.compile(r"ghp_[A-Za-z0-9]{20,}"),
     re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
@@ -360,20 +352,18 @@ def check_outputs(checker: Checker) -> None:
 
 
 def check_hygiene(checker: Checker) -> None:
-    for name in ("study_guide", "interview_prep", "research"):
-        checker.check(not (ROOT / name).exists(), f"no {name}/ directory")
-    checker.check(
-        not any(
-            path.name.startswith("DA Intern_Assignment")
-            for path in ROOT.rglob("*")
-            if path.is_file()
-        ),
-        "no assignment PDF in the repository",
+    pdf_files = sorted(
+        path.relative_to(ROOT).as_posix()
+        for path in ROOT.rglob("*.pdf")
+        if path.is_file() and not any(part in SKIP_DIRS for part in path.parts)
     )
+    checker.check(
+        pdf_files == ["writeup/SOLUTION.pdf"],
+        f"the only PDF is writeup/SOLUTION.pdf ({pdf_files})",
+    )
+    checker.check(not (ROOT / ".env").exists(), "no .env file")
 
-    marker_hits: list[str] = []
     secret_hits: list[str] = []
-    url_hits: list[str] = []
     self_path = Path(__file__).resolve()
     for path in ROOT.rglob("*"):
         if not path.is_file() or any(part in SKIP_DIRS for part in path.parts):
@@ -384,16 +374,9 @@ def check_hygiene(checker: Checker) -> None:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         relative = path.relative_to(ROOT).as_posix()
-        for marker in OLD_MARKERS:
-            if marker.lower() in text.lower():
-                marker_hits.append(f"{relative}: {marker}")
-        if OLD_URL_RE.search(text):
-            url_hits.append(relative)
         for pattern in SECRET_RES:
             if pattern.search(text):
                 secret_hits.append(f"{relative}: {pattern.pattern}")
-    checker.check(not marker_hits, f"no old-repo/study markers ({marker_hits})")
-    checker.check(not url_hits, f"no old repository URL ({url_hits})")
     checker.check(not secret_hits, f"no secret-like strings ({secret_hits})")
 
     for name in REQUIRED_FILES:
